@@ -174,6 +174,16 @@ Helping students understand computational thinking and imperative programming.
   <img src="https://streak-stats.demolab.com?user=vDonasan&theme=default&background=E4F8FC&border=9BDDE8&stroke=9BDDE8&ring=C65AAB&fire=E8B84D&currStreakLabel=269DBA&sideLabels=477D8C&currStreakNum=269DBA&sideNums=269DBA&dates=6796A2"/>
 </p>
 
+<h2 align="center"><img src="https://api.iconify.design/lucide/fish.svg?color=%23269DBA" width="22" align="top"/>&nbsp; A TRAIL ACROSS THE SEA FLOOR</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vDonasan/vDonasan/output/ocean-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vDonasan/vDonasan/output/ocean-snake.svg"/>
+    <img alt="Animated sea creature eating through my GitHub contributions" src="https://raw.githubusercontent.com/vDonasan/vDonasan/output/ocean-snake.svg"/>
+  </picture>
+</p>
+
 <h2 align="center"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%23269DBA" width="22" align="top"/>&nbsp; A FEW THINGS I BELIEVE IN</h2>
 
 <p align="center">
