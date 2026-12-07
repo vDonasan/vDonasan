@@ -9,8 +9,7 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vDonasan&show_icons=true&hide_border=true&bg_color=0A2F50&title_color=FFD166&text_color=E6FBFF&icon_color=7FD4F2&include_all_commits=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vDonasan&layout=compact&hide_border=true&bg_color=0A2F50&title_color=FFD166&text_color=E6FBFF"/>
+  <img src="https://raw.githubusercontent.com/vDonasan/vDonasan/output/ocean-stats.svg" width="100%" alt="GitHub stats and most used languages"/>
 </p>
 
 <p align="center">
