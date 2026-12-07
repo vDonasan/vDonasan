@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ocean-sea.svg" width="100%" alt="Vitor Donasan — Computer Engineering student at PUCPR and Automation &amp; IT Intern at OKE do Brasil. Skills: Java, Python, C, C++, C#, JavaScript, TypeScript, MATLAB, Flask, Node.js, REST APIs, MySQL, PostgreSQL, Power Apps, Power Automate, Power BI, Git, Linux, Unity, SolidWorks."/>
+  <img src="./assets/ocean.svg" width="100%" alt="Vitor Donasan — Computer Engineering student at PUCPR and Automation &amp; IT Intern at OKE do Brasil. Skills: Java, Python, C, C++, C#, JavaScript, TypeScript, MATLAB, Flask, Node.js, REST APIs, MySQL, PostgreSQL, Power Apps, Power Automate, Power BI, Git, Linux, Unity, SolidWorks."/>
 </p>
 
 <p align="center">
