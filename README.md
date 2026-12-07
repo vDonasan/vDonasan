@@ -15,10 +15,8 @@
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="./assets/section-about.svg" width="100%" alt="About Me"/>
 </p>
-
-<h2 align="center"><img src="https://api.iconify.design/lucide/droplets.svg?color=%23269DBA" width="22" align="top"/>&nbsp; ABOUT ME</h2>
 
 <p align="center">
   <i>"Understand it. Build it. Make it better."</i>
@@ -53,10 +51,8 @@ Some things I've built and worked with:
 - Maintenance management and Helpdesk systems.
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="./assets/section-toolbox.svg" width="100%" alt="My Little Toolbox"/>
 </p>
-
-<h2 align="center"><img src="https://api.iconify.design/lucide/fish.svg?color=%23269DBA" width="22" align="top"/>&nbsp; MY LITTLE TOOLBOX</h2>
 
 <details open>
 <summary><b><img src="https://api.iconify.design/lucide/code-xml.svg?color=%23C65AAB" width="18" align="top"/>&nbsp; Programming Languages</b></summary>
@@ -134,10 +130,8 @@ Some things I've built and worked with:
 </details>
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="./assets/section-upto.svg" width="100%" alt="What I've Been Up To"/>
 </p>
-
-<h2 align="center"><img src="https://api.iconify.design/lucide/anchor.svg?color=%23269DBA" width="22" align="top"/>&nbsp; WHAT I'VE BEEN UP TO</h2>
 
 ### <img src="https://api.iconify.design/lucide/factory.svg?color=%23C65AAB" width="20" align="top"/>&nbsp; OKE do Brasil
 **Automation & IT Intern** · October 2026 – Present
@@ -160,10 +154,8 @@ Helping students understand computational thinking and imperative programming.
 - Problem-solving exercises.
 
 <p align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
+  <img src="./assets/section-activity.svg" width="100%" alt="GitHub Activity"/>
 </p>
-
-<h2 align="center"><img src="https://api.iconify.design/lucide/shell.svg?color=%23269DBA" width="22" align="top"/>&nbsp; GITHUB ACTIVITY</h2>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=vDonasan&show_icons=true&theme=default&bg_color=E4F8FC&title_color=269DBA&text_color=477D8C&icon_color=C65AAB&border_color=9BDDE8&include_all_commits=true"/>
@@ -174,7 +166,9 @@ Helping students understand computational thinking and imperative programming.
   <img src="https://streak-stats.demolab.com?user=vDonasan&theme=default&background=E4F8FC&border=9BDDE8&stroke=9BDDE8&ring=C65AAB&fire=E8B84D&currStreakLabel=269DBA&sideLabels=477D8C&currStreakNum=269DBA&sideNums=269DBA&dates=6796A2"/>
 </p>
 
-<h2 align="center"><img src="https://api.iconify.design/lucide/fish.svg?color=%23269DBA" width="22" align="top"/>&nbsp; A TRAIL ACROSS THE SEA FLOOR</h2>
+<p align="center">
+  <img src="./assets/section-trail.svg" width="100%" alt="A Trail Across The Sea Floor"/>
+</p>
 
 <p align="center">
   <picture>
@@ -184,7 +178,9 @@ Helping students understand computational thinking and imperative programming.
   </picture>
 </p>
 
-<h2 align="center"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%23269DBA" width="22" align="top"/>&nbsp; A FEW THINGS I BELIEVE IN</h2>
+<p align="center">
+  <img src="./assets/section-believe.svg" width="100%" alt="A Few Things I Believe In"/>
+</p>
 
 <p align="center">
   <b>Curiosity is the beginning of everything.</b>
@@ -194,10 +190,6 @@ Helping students understand computational thinking and imperative programming.
   <br/>
   Whether it's a complex backend system, an automation workflow
   or a random side project, there's always something new to discover.
-</p>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt=""/>
 </p>
 
 <p align="center">
@@ -211,5 +203,5 @@ Helping students understand computational thinking and imperative programming.
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Sea floor with seaweed, coral and shells"/>
+  <img src="./assets/footer.svg" width="100%" alt="Sea floor with seaweed, coral, a crab, a starfish and a frog"/>
 </p>
