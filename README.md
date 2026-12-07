@@ -1,13 +1,5 @@
 <p align="center">
-  <img src="./assets/ocean-flowers.webp" width="100%" alt="Underwater blue background with colorful retro sea flowers"/>
-</p>
-
-<h1 align="center">Vitor Donasan</h1>
-
-<p align="center">
-  <b>Computer Engineering · Backend Development · Automation</b>
-  <br/>
-  <i>somewhere between code and creativity</i>
+  <img src="./assets/header.svg" width="100%" alt="Vitor Donasan — Computer Engineering, Backend and Automation"/>
 </p>
 
 <p align="center">
@@ -22,9 +14,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1200&color=269DBA&center=true&vCenter=true&width=650&lines=Welcome+to+my+little+corner+of+the+ocean;Java+%7C+Python+%7C+C+%7C+TypeScript;Building+systems+and+automating+things;Always+curious%2C+always+creating"/>
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</p>
 
-<h2 align="center">🫧 ABOUT ME</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/droplets.svg?color=%23269DBA" width="22" align="top"/>&nbsp; ABOUT ME</h2>
 
 <p align="center">
   <i>"Understand it. Build it. Make it better."</i>
@@ -59,13 +53,13 @@ Some things I've built and worked with:
 - Maintenance management and Helpdesk systems.
 
 <p align="center">
-  <img src="./assets/ocean-flowers.webp" width="100%" alt="Retro underwater flower pattern"/>
+  <img src="./assets/divider.svg" width="100%" alt=""/>
 </p>
 
-<h2 align="center">🐠 MY LITTLE TOOLBOX</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/fish.svg?color=%23269DBA" width="22" align="top"/>&nbsp; MY LITTLE TOOLBOX</h2>
 
 <details open>
-<summary><b>🌺 Programming Languages</b></summary>
+<summary><b><img src="https://api.iconify.design/lucide/code-xml.svg?color=%23C65AAB" width="18" align="top"/>&nbsp; Programming Languages</b></summary>
 <br/>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,c,cpp,cs,js,ts,matlab&theme=light"/>
@@ -73,18 +67,18 @@ Some things I've built and worked with:
 
 | Language | What I do with it |
 |---|---|
-| ☕ **Java** | OOP, Swing, MVC, serialization and file management |
-| 🐍 **Python** | Flask APIs, automation, simulations and image processing |
-| ⚙️ **C** | Algorithms, matrices, file manipulation and terminal applications |
-| 💻 **C++** | Computer Engineering coursework |
-| 🎮 **C#** | Unity, 2D games and online multiplayer |
-| 🌐 **JavaScript** | Frontend, REST API integration and real-time search |
-| 🔷 **TypeScript** | Internal monitoring systems |
-| 📐 **MATLAB** | Numerical analysis and engineering calculations |
+| <img src="https://skillicons.dev/icons?i=java" width="20" align="top"/> **Java** | OOP, Swing, MVC, serialization and file management |
+| <img src="https://skillicons.dev/icons?i=python" width="20" align="top"/> **Python** | Flask APIs, automation, simulations and image processing |
+| <img src="https://skillicons.dev/icons?i=c" width="20" align="top"/> **C** | Algorithms, matrices, file manipulation and terminal applications |
+| <img src="https://skillicons.dev/icons?i=cpp" width="20" align="top"/> **C++** | Computer Engineering coursework |
+| <img src="https://skillicons.dev/icons?i=cs" width="20" align="top"/> **C#** | Unity, 2D games and online multiplayer |
+| <img src="https://skillicons.dev/icons?i=js" width="20" align="top"/> **JavaScript** | Frontend, REST API integration and real-time search |
+| <img src="https://skillicons.dev/icons?i=ts" width="20" align="top"/> **TypeScript** | Internal monitoring systems |
+| <img src="https://skillicons.dev/icons?i=matlab" width="20" align="top"/> **MATLAB** | Numerical analysis and engineering calculations |
 </details>
 
 <details>
-<summary><b>🪼 Backend & Web Development</b></summary>
+<summary><b><img src="https://api.iconify.design/lucide/server.svg?color=%23C65AAB" width="18" align="top"/>&nbsp; Backend &amp; Web Development</b></summary>
 <br/>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flask,nodejs,html,css,js,ts&theme=light"/>
@@ -98,7 +92,7 @@ Some things I've built and worked with:
 </details>
 
 <details>
-<summary><b>🦀 Databases & Persistence</b></summary>
+<summary><b><img src="https://api.iconify.design/lucide/database.svg?color=%23C65AAB" width="18" align="top"/>&nbsp; Databases &amp; Persistence</b></summary>
 <br/>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light"/>
@@ -111,7 +105,7 @@ Some things I've built and worked with:
 </details>
 
 <details>
-<summary><b>🫧 Automation & Microsoft Ecosystem</b></summary>
+<summary><b><img src="https://api.iconify.design/lucide/workflow.svg?color=%23C65AAB" width="18" align="top"/>&nbsp; Automation &amp; Microsoft Ecosystem</b></summary>
 <br/>
 <p align="center">
   <img src="https://img.shields.io/badge/Power%20Apps-742774?style=flat-square&logo=powerapps&logoColor=white"/>
@@ -127,7 +121,7 @@ Some things I've built and worked with:
 </details>
 
 <details>
-<summary><b>🐬 Tools & Other Technologies</b></summary>
+<summary><b><img src="https://api.iconify.design/lucide/wrench.svg?color=%23C65AAB" width="18" align="top"/>&nbsp; Tools &amp; Other Technologies</b></summary>
 <br/>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,linux,unity&theme=light"/>
@@ -139,11 +133,13 @@ Some things I've built and worked with:
 - **SolidWorks:** 3D modeling and engineering.
 </details>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</p>
 
-<h2 align="center">🪸 WHAT I'VE BEEN UP TO</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/anchor.svg?color=%23269DBA" width="22" align="top"/>&nbsp; WHAT I'VE BEEN UP TO</h2>
 
-### 🏭 OKE do Brasil
+### <img src="https://api.iconify.design/lucide/factory.svg?color=%23C65AAB" width="20" align="top"/>&nbsp; OKE do Brasil
 **Automation & IT Intern** · October 2026 – Present
 
 Working on software solutions for industrial operations and internal processes.
@@ -154,7 +150,7 @@ Working on software solutions for industrial operations and internal processes.
 - Built an Equipment Calibration Monitoring System using TypeScript and PostgreSQL.
 - Developed a Helpdesk system using Python and HTML.
 
-### 🎓 PUCPR
+### <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23C65AAB" width="20" align="top"/>&nbsp; PUCPR
 **Programming Teaching Assistant** · 2026.1 – Present
 
 Helping students understand computational thinking and imperative programming.
@@ -164,10 +160,10 @@ Helping students understand computational thinking and imperative programming.
 - Problem-solving exercises.
 
 <p align="center">
-  <img src="./assets/ocean-flowers.webp" width="100%" alt="Colorful retro sea flowers"/>
+  <img src="./assets/divider.svg" width="100%" alt=""/>
 </p>
 
-<h2 align="center">🐚 GITHUB ACTIVITY</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/shell.svg?color=%23269DBA" width="22" align="top"/>&nbsp; GITHUB ACTIVITY</h2>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=vDonasan&show_icons=true&theme=default&bg_color=E4F8FC&title_color=269DBA&text_color=477D8C&icon_color=C65AAB&border_color=9BDDE8&include_all_commits=true"/>
@@ -178,7 +174,7 @@ Helping students understand computational thinking and imperative programming.
   <img src="https://streak-stats.demolab.com?user=vDonasan&theme=default&background=E4F8FC&border=9BDDE8&stroke=9BDDE8&ring=C65AAB&fire=E8B84D&currStreakLabel=269DBA&sideLabels=477D8C&currStreakNum=269DBA&sideNums=269DBA&dates=6796A2"/>
 </p>
 
-<h2 align="center">🌸 A FEW THINGS I BELIEVE IN</h2>
+<h2 align="center"><img src="https://api.iconify.design/lucide/lightbulb.svg?color=%23269DBA" width="22" align="top"/>&nbsp; A FEW THINGS I BELIEVE IN</h2>
 
 <p align="center">
   <b>Curiosity is the beginning of everything.</b>
@@ -190,10 +186,12 @@ Helping students understand computational thinking and imperative programming.
   or a random side project, there's always something new to discover.
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt=""/>
+</p>
 
 <p align="center">
-  <b>🌊 THANKS FOR SWIMMING BY! 🌊</b>
+  <img src="https://api.iconify.design/lucide/waves.svg?color=%23269DBA" width="22" align="top"/>&nbsp; <b>THANKS FOR SWIMMING BY!</b> &nbsp;<img src="https://api.iconify.design/lucide/waves.svg?color=%23269DBA" width="22" align="top"/>
   <br/>
   <i>Open to opportunities in Software Development, Backend & Automation.</i>
   <br/><br/>
@@ -203,5 +201,5 @@ Helping students understand computational thinking and imperative programming.
 </p>
 
 <p align="center">
-  <img src="./assets/ocean-flowers.webp" width="100%" alt="Underwater flowers footer"/>
+  <img src="./assets/footer.svg" width="100%" alt="Sea floor with seaweed, coral and shells"/>
 </p>
